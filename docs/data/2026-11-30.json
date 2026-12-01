@@ -156,7 +156,18 @@
         "[참고] 컨센서스 목표주가 대비 +61%",
         "[참고] ROE 16.0%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "001450",
+        "name": "현대해상",
+        "open": 34450.0,
+        "close": 35350.0,
+        "high": 35500.0,
+        "low": 34350.0,
+        "return_pct": 2.61,
+        "max_gain_pct": 3.05,
+        "max_loss_pct": -0.29
+      }
     },
     {
       "rank": 2,
@@ -230,7 +241,18 @@
         "[참고] 컨센서스 목표주가 대비 +105%",
         "[참고] ROE 6.0%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "096770",
+        "name": "SK이노베이션",
+        "open": 96500.0,
+        "close": 97500.0,
+        "high": 97600.0,
+        "low": 94500.0,
+        "return_pct": 1.04,
+        "max_gain_pct": 1.14,
+        "max_loss_pct": -2.07
+      }
     },
     {
       "rank": 3,
@@ -304,7 +326,18 @@
         "[참고] 컨센서스 목표주가 대비 +152%",
         "[참고] ROE 22.0%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "064350",
+        "name": "현대로템",
+        "open": 63400.0,
+        "close": 66700.0,
+        "high": 66800.0,
+        "low": 63300.0,
+        "return_pct": 5.21,
+        "max_gain_pct": 5.36,
+        "max_loss_pct": -0.16
+      }
     },
     {
       "rank": 4,
@@ -378,7 +411,18 @@
         "[참고] 컨센서스 목표주가 대비 +80%",
         "[참고] ROE 17.0%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "069620",
+        "name": "대웅제약",
+        "open": 95100.0,
+        "close": 94900.0,
+        "high": 95900.0,
+        "low": 94200.0,
+        "return_pct": -0.21,
+        "max_gain_pct": 0.84,
+        "max_loss_pct": -0.95
+      }
     },
     {
       "rank": 5,
@@ -452,7 +496,18 @@
         "[참고] 컨센서스 목표주가 대비 +65%",
         "[참고] ROE 6.3%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "030200",
+        "name": "KT",
+        "open": 44600.0,
+        "close": 44250.0,
+        "high": 45100.0,
+        "low": 44000.0,
+        "return_pct": -0.78,
+        "max_gain_pct": 1.12,
+        "max_loss_pct": -1.35
+      }
     },
     {
       "rank": 6,
@@ -526,7 +581,18 @@
         "[참고] 컨센서스 목표주가 대비 +53%",
         "[참고] ROE 11.7%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "175330",
+        "name": "JB금융지주",
+        "open": 24200.0,
+        "close": 24300.0,
+        "high": 24800.0,
+        "low": 23900.0,
+        "return_pct": 0.41,
+        "max_gain_pct": 2.48,
+        "max_loss_pct": -1.24
+      }
     },
     {
       "rank": 7,
@@ -600,7 +666,18 @@
         "[참고] 컨센서스 목표주가 대비 +125%",
         "[참고] ROE 24.5%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "329180",
+        "name": "HD현대중공업",
+        "open": 252500.0,
+        "close": 256500.0,
+        "high": 257000.0,
+        "low": 249000.0,
+        "return_pct": 1.58,
+        "max_gain_pct": 1.78,
+        "max_loss_pct": -1.39
+      }
     },
     {
       "rank": 8,
@@ -674,7 +751,18 @@
         "[참고] 컨센서스 목표주가 대비 +116%",
         "[참고] ROE 8.6%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "006260",
+        "name": "LS",
+        "open": 169500.0,
+        "close": 182700.0,
+        "high": 183100.0,
+        "low": 169200.0,
+        "return_pct": 7.79,
+        "max_gain_pct": 8.02,
+        "max_loss_pct": -0.18
+      }
     },
     {
       "rank": 9,
@@ -748,7 +836,18 @@
         "[참고] 컨센서스 목표주가 대비 +43%",
         "[참고] ROE 7.0%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "024110",
+        "name": "기업은행",
+        "open": 18650.0,
+        "close": 18960.0,
+        "high": 19190.0,
+        "low": 18620.0,
+        "return_pct": 1.66,
+        "max_gain_pct": 2.9,
+        "max_loss_pct": -0.16
+      }
     },
     {
       "rank": 10,
@@ -822,7 +921,18 @@
         "[참고] 컨센서스 목표주가 대비 +109%",
         "[참고] ROE 22.2%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "267250",
+        "name": "HD현대",
+        "open": 120100.0,
+        "close": 126200.0,
+        "high": 127000.0,
+        "low": 118500.0,
+        "return_pct": 5.08,
+        "max_gain_pct": 5.75,
+        "max_loss_pct": -1.33
+      }
     }
   ],
   "previous_result": {
@@ -1451,5 +1561,191 @@
       "min_oc_after_down_samples": 10
     },
     "max_per_sector": 3
+  },
+  "realized": {
+    "date": "2026-11-30",
+    "trade_date": "2026-11-30",
+    "benchmark_pct": 4.16,
+    "results": [
+      {
+        "code": "001450",
+        "name": "현대해상",
+        "open": 34450.0,
+        "close": 35350.0,
+        "high": 35500.0,
+        "low": 34350.0,
+        "return_pct": 2.61,
+        "max_gain_pct": 3.05,
+        "max_loss_pct": -0.29
+      },
+      {
+        "code": "096770",
+        "name": "SK이노베이션",
+        "open": 96500.0,
+        "close": 97500.0,
+        "high": 97600.0,
+        "low": 94500.0,
+        "return_pct": 1.04,
+        "max_gain_pct": 1.14,
+        "max_loss_pct": -2.07
+      },
+      {
+        "code": "064350",
+        "name": "현대로템",
+        "open": 63400.0,
+        "close": 66700.0,
+        "high": 66800.0,
+        "low": 63300.0,
+        "return_pct": 5.21,
+        "max_gain_pct": 5.36,
+        "max_loss_pct": -0.16
+      },
+      {
+        "code": "069620",
+        "name": "대웅제약",
+        "open": 95100.0,
+        "close": 94900.0,
+        "high": 95900.0,
+        "low": 94200.0,
+        "return_pct": -0.21,
+        "max_gain_pct": 0.84,
+        "max_loss_pct": -0.95
+      },
+      {
+        "code": "030200",
+        "name": "KT",
+        "open": 44600.0,
+        "close": 44250.0,
+        "high": 45100.0,
+        "low": 44000.0,
+        "return_pct": -0.78,
+        "max_gain_pct": 1.12,
+        "max_loss_pct": -1.35
+      },
+      {
+        "code": "175330",
+        "name": "JB금융지주",
+        "open": 24200.0,
+        "close": 24300.0,
+        "high": 24800.0,
+        "low": 23900.0,
+        "return_pct": 0.41,
+        "max_gain_pct": 2.48,
+        "max_loss_pct": -1.24
+      },
+      {
+        "code": "329180",
+        "name": "HD현대중공업",
+        "open": 252500.0,
+        "close": 256500.0,
+        "high": 257000.0,
+        "low": 249000.0,
+        "return_pct": 1.58,
+        "max_gain_pct": 1.78,
+        "max_loss_pct": -1.39
+      },
+      {
+        "code": "006260",
+        "name": "LS",
+        "open": 169500.0,
+        "close": 182700.0,
+        "high": 183100.0,
+        "low": 169200.0,
+        "return_pct": 7.79,
+        "max_gain_pct": 8.02,
+        "max_loss_pct": -0.18
+      },
+      {
+        "code": "024110",
+        "name": "기업은행",
+        "open": 18650.0,
+        "close": 18960.0,
+        "high": 19190.0,
+        "low": 18620.0,
+        "return_pct": 1.66,
+        "max_gain_pct": 2.9,
+        "max_loss_pct": -0.16
+      },
+      {
+        "code": "267250",
+        "name": "HD현대",
+        "open": 120100.0,
+        "close": 126200.0,
+        "high": 127000.0,
+        "low": 118500.0,
+        "return_pct": 5.08,
+        "max_gain_pct": 5.75,
+        "max_loss_pct": -1.33
+      }
+    ],
+    "avg_return_pct": 2.44,
+    "excess_pct": -1.72,
+    "win_count": 8,
+    "total_count": 10,
+    "best": {
+      "code": "006260",
+      "name": "LS",
+      "open": 169500.0,
+      "close": 182700.0,
+      "high": 183100.0,
+      "low": 169200.0,
+      "return_pct": 7.79,
+      "max_gain_pct": 8.02,
+      "max_loss_pct": -0.18
+    },
+    "worst": {
+      "code": "030200",
+      "name": "KT",
+      "open": 44600.0,
+      "close": 44250.0,
+      "high": 45100.0,
+      "low": 44000.0,
+      "return_pct": -0.78,
+      "max_gain_pct": 1.12,
+      "max_loss_pct": -1.35
+    },
+    "variants": {
+      "reversal": {
+        "label": "역추세 (대조군)",
+        "traded": true,
+        "avg_return_pct": 3.8,
+        "excess_pct": -0.36,
+        "win_count": 8,
+        "total_count": 9
+      },
+      "momentum": {
+        "label": "추세추종 (대조군)",
+        "traded": true,
+        "avg_return_pct": 1.49,
+        "excess_pct": -2.67,
+        "win_count": 8,
+        "total_count": 10
+      },
+      "oversold": {
+        "label": "과매도 단일팩터 (대조군)",
+        "traded": true,
+        "avg_return_pct": 2.32,
+        "excess_pct": -1.84,
+        "win_count": 8,
+        "total_count": 10
+      },
+      "quality_oversold": {
+        "label": "우량 과매도 (2단계, 발행본)",
+        "traded": true,
+        "avg_return_pct": 2.44,
+        "excess_pct": -1.72,
+        "win_count": 8,
+        "total_count": 10
+      },
+      "reversal_timed": {
+        "label": "역추세 + 시장 타이밍",
+        "traded": false,
+        "avg_return_pct": 0.0,
+        "excess_pct": 0.0,
+        "win_count": 0,
+        "total_count": 0
+      }
+    },
+    "stale_open_dropped": 1
   }
 }
