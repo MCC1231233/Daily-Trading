@@ -1,6 +1,18 @@
 {
   "reports": [
     {
+      "date": "2026-12-11",
+      "trade_date": "2026-12-14",
+      "regime": "neutral",
+      "pick_count": 10,
+      "top_names": [
+        "KT&G",
+        "파크시스템스",
+        "파마리서치"
+      ],
+      "scored": false
+    },
+    {
       "date": "2026-12-10",
       "trade_date": "2026-12-11",
       "regime": "risk_on",
@@ -10,7 +22,39 @@
         "롯데관광개발",
         "파크시스템스"
       ],
-      "scored": false
+      "scored": true,
+      "avg_return_pct": -2.1,
+      "excess_pct": -0.63,
+      "benchmark_pct": -1.47,
+      "win_count": 2,
+      "total_count": 10,
+      "variant_returns": {
+        "reversal": {
+          "avg": -2.81,
+          "excess": -1.34,
+          "traded": true
+        },
+        "momentum": {
+          "avg": 2.61,
+          "excess": 4.08,
+          "traded": true
+        },
+        "oversold": {
+          "avg": -1.96,
+          "excess": -0.49,
+          "traded": true
+        },
+        "quality_oversold": {
+          "avg": -2.1,
+          "excess": -0.63,
+          "traded": true
+        },
+        "reversal_timed": {
+          "avg": -2.81,
+          "excess": -1.34,
+          "traded": true
+        }
+      }
     },
     {
       "date": "2026-12-09",
@@ -3784,84 +3828,84 @@
       }
     }
   ],
-  "updated_at": "2026-12-10 16:26:08 KST",
+  "updated_at": "2026-12-11 17:59:30 KST",
   "performance": {
-    "sessions": 87,
-    "avg_daily_return_pct": 0.091,
-    "cumulative_return_pct": 6.02,
+    "sessions": 88,
+    "avg_daily_return_pct": 0.066,
+    "cumulative_return_pct": 3.79,
     "positive_sessions": 47,
-    "session_win_rate_pct": 54.0,
+    "session_win_rate_pct": 53.4,
     "best_session_pct": 5.92,
     "worst_session_pct": -7.7,
-    "pick_win_rate_pct": 51.2
+    "pick_win_rate_pct": 50.8
   },
   "shadow": {
-    "sessions": 87,
+    "sessions": 88,
     "variants": {
-      "oversold": {
-        "label": "과매도 단일팩터 (대조군)",
-        "sessions": 87,
-        "traded_sessions": 87,
-        "avg_daily_pct": 0.341,
-        "cumulative_pct": 31.39,
-        "win_rate_pct": 54.0,
-        "avg_excess_pct": 0.315,
-        "tstat": 1.14,
-        "significant": false,
-        "sessions_needed": 262,
-        "confidence_note": "아직 우연과 구분 안 됨. 이 효과크기가 유지되면 약 262거래일 필요"
-      },
       "momentum": {
         "label": "추세추종 (대조군)",
-        "sessions": 87,
-        "traded_sessions": 87,
-        "avg_daily_pct": -0.287,
-        "cumulative_pct": -25.37,
-        "win_rate_pct": 49.4,
-        "avg_excess_pct": -0.288,
-        "tstat": -0.78,
+        "sessions": 88,
+        "traded_sessions": 88,
+        "avg_daily_pct": -0.254,
+        "cumulative_pct": -23.43,
+        "win_rate_pct": 50.0,
+        "avg_excess_pct": -0.237,
+        "tstat": -0.64,
         "significant": false,
         "sessions_needed": null,
         "confidence_note": "아직 우연과 구분 안 됨"
       },
       "reversal": {
         "label": "역추세 (대조군)",
-        "sessions": 87,
-        "traded_sessions": 87,
-        "avg_daily_pct": -0.081,
-        "cumulative_pct": -8.77,
-        "win_rate_pct": 43.7,
-        "avg_excess_pct": -0.089,
-        "tstat": -0.33,
+        "sessions": 88,
+        "traded_sessions": 88,
+        "avg_daily_pct": -0.112,
+        "cumulative_pct": -11.33,
+        "win_rate_pct": 43.2,
+        "avg_excess_pct": -0.104,
+        "tstat": -0.39,
         "significant": false,
         "sessions_needed": null,
         "confidence_note": "아직 우연과 구분 안 됨"
       },
       "quality_oversold": {
         "label": "우량 과매도 (2단계, 발행본)",
-        "sessions": 73,
-        "traded_sessions": 73,
-        "avg_daily_pct": -0.012,
-        "cumulative_pct": -2.6,
-        "win_rate_pct": 53.4,
-        "avg_excess_pct": 0.112,
-        "tstat": 0.43,
+        "sessions": 74,
+        "traded_sessions": 74,
+        "avg_daily_pct": -0.041,
+        "cumulative_pct": -4.65,
+        "win_rate_pct": 52.7,
+        "avg_excess_pct": 0.102,
+        "tstat": 0.4,
         "significant": false,
-        "sessions_needed": 1560,
-        "confidence_note": "아직 우연과 구분 안 됨. 이 효과크기가 유지되면 약 1560거래일 필요"
+        "sessions_needed": 1864,
+        "confidence_note": "아직 우연과 구분 안 됨. 이 효과크기가 유지되면 약 1864거래일 필요"
       },
       "reversal_timed": {
         "label": "역추세 + 시장 타이밍",
-        "sessions": 87,
-        "traded_sessions": 52,
-        "avg_daily_pct": 0.08,
-        "cumulative_pct": 5.71,
-        "win_rate_pct": 27.6,
-        "avg_excess_pct": -0.096,
-        "tstat": -0.4,
+        "sessions": 88,
+        "traded_sessions": 53,
+        "avg_daily_pct": 0.047,
+        "cumulative_pct": 2.74,
+        "win_rate_pct": 27.3,
+        "avg_excess_pct": -0.111,
+        "tstat": -0.47,
         "significant": false,
         "sessions_needed": null,
         "confidence_note": "아직 우연과 구분 안 됨"
+      },
+      "oversold": {
+        "label": "과매도 단일팩터 (대조군)",
+        "sessions": 88,
+        "traded_sessions": 88,
+        "avg_daily_pct": 0.315,
+        "cumulative_pct": 28.81,
+        "win_rate_pct": 53.4,
+        "avg_excess_pct": 0.305,
+        "tstat": 1.12,
+        "significant": false,
+        "sessions_needed": 276,
+        "confidence_note": "아직 우연과 구분 안 됨. 이 효과크기가 유지되면 약 276거래일 필요"
       }
     }
   }

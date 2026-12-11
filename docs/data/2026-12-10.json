@@ -158,7 +158,18 @@
         "[참고] 컨센서스 목표주가 대비 +48%",
         "[참고] ROE 11.1%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "033780",
+        "name": "KT&G",
+        "open": 166000.0,
+        "close": 166700.0,
+        "high": 169500.0,
+        "low": 165700.0,
+        "return_pct": 0.42,
+        "max_gain_pct": 2.11,
+        "max_loss_pct": -0.18
+      }
     },
     {
       "rank": 2,
@@ -234,7 +245,18 @@
         "[참고] 컨센서스 목표주가 대비 +98%",
         "[참고] ROE 11.9%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "032350",
+        "name": "롯데관광개발",
+        "open": 8580.0,
+        "close": 8240.0,
+        "high": 8580.0,
+        "low": 8200.0,
+        "return_pct": -3.96,
+        "max_gain_pct": 0.0,
+        "max_loss_pct": -4.43
+      }
     },
     {
       "rank": 3,
@@ -310,7 +332,18 @@
         "[참고] 컨센서스 목표주가 대비 +84%",
         "[참고] ROE 5.2%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "140860",
+        "name": "파크시스템스",
+        "open": 170000.0,
+        "close": 162800.0,
+        "high": 171900.0,
+        "low": 162000.0,
+        "return_pct": -4.24,
+        "max_gain_pct": 1.12,
+        "max_loss_pct": -4.71
+      }
     },
     {
       "rank": 4,
@@ -386,7 +419,18 @@
         "[참고] 컨센서스 목표주가 대비 +41%",
         "[참고] ROE 12.3%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "214430",
+        "name": "아이쓰리시스템",
+        "open": 50800.0,
+        "close": 52000.0,
+        "high": 53900.0,
+        "low": 49650.0,
+        "return_pct": 2.36,
+        "max_gain_pct": 6.1,
+        "max_loss_pct": -2.26
+      }
     },
     {
       "rank": 5,
@@ -462,7 +506,18 @@
         "[참고] 컨센서스 목표주가 대비 +53%",
         "[참고] ROE 11.6%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "175330",
+        "name": "JB금융지주",
+        "open": 23850.0,
+        "close": 23500.0,
+        "high": 24500.0,
+        "low": 23300.0,
+        "return_pct": -1.47,
+        "max_gain_pct": 2.73,
+        "max_loss_pct": -2.31
+      }
     },
     {
       "rank": 6,
@@ -538,7 +593,18 @@
         "[참고] 컨센서스 목표주가 대비 +45%",
         "[참고] ROE 9.4%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "006120",
+        "name": "SK디스커버리",
+        "open": 58400.0,
+        "close": 58200.0,
+        "high": 59000.0,
+        "low": 57100.0,
+        "return_pct": -0.34,
+        "max_gain_pct": 1.03,
+        "max_loss_pct": -2.23
+      }
     },
     {
       "rank": 7,
@@ -614,7 +680,18 @@
         "[참고] 컨센서스 목표주가 대비 +66%",
         "[참고] ROE 21.4%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "214450",
+        "name": "파마리서치",
+        "open": 250000.0,
+        "close": 239000.0,
+        "high": 250000.0,
+        "low": 238000.0,
+        "return_pct": -4.4,
+        "max_gain_pct": 0.0,
+        "max_loss_pct": -4.8
+      }
     },
     {
       "rank": 8,
@@ -690,7 +767,18 @@
         "[참고] 컨센서스 목표주가 대비 +46%",
         "[참고] ROE 5.8%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "031210",
+        "name": "서울보증보험",
+        "open": 38200.0,
+        "close": 37200.0,
+        "high": 38350.0,
+        "low": 36800.0,
+        "return_pct": -2.62,
+        "max_gain_pct": 0.39,
+        "max_loss_pct": -3.66
+      }
     },
     {
       "rank": 9,
@@ -765,7 +853,18 @@
         "[참고] 외국인 5일 순매수 -5.5% · 기관 -9.3%",
         "[참고] ROE 38.9%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "039200",
+        "name": "오스코텍",
+        "open": 30050.0,
+        "close": 29650.0,
+        "high": 31300.0,
+        "low": 29400.0,
+        "return_pct": -1.33,
+        "max_gain_pct": 4.16,
+        "max_loss_pct": -2.16
+      }
     },
     {
       "rank": 10,
@@ -841,7 +940,18 @@
         "[참고] 컨센서스 목표주가 대비 +97%",
         "[참고] ROE 11.5%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "357780",
+        "name": "솔브레인",
+        "open": 241000.0,
+        "close": 228000.0,
+        "high": 241000.0,
+        "low": 225500.0,
+        "return_pct": -5.39,
+        "max_gain_pct": 0.0,
+        "max_loss_pct": -6.43
+      }
     }
   ],
   "previous_result": {
@@ -1468,5 +1578,191 @@
       "min_oc_after_down_samples": 10
     },
     "max_per_sector": 3
+  },
+  "realized": {
+    "date": "2026-12-10",
+    "trade_date": "2026-12-11",
+    "benchmark_pct": -1.47,
+    "results": [
+      {
+        "code": "033780",
+        "name": "KT&G",
+        "open": 166000.0,
+        "close": 166700.0,
+        "high": 169500.0,
+        "low": 165700.0,
+        "return_pct": 0.42,
+        "max_gain_pct": 2.11,
+        "max_loss_pct": -0.18
+      },
+      {
+        "code": "032350",
+        "name": "롯데관광개발",
+        "open": 8580.0,
+        "close": 8240.0,
+        "high": 8580.0,
+        "low": 8200.0,
+        "return_pct": -3.96,
+        "max_gain_pct": 0.0,
+        "max_loss_pct": -4.43
+      },
+      {
+        "code": "140860",
+        "name": "파크시스템스",
+        "open": 170000.0,
+        "close": 162800.0,
+        "high": 171900.0,
+        "low": 162000.0,
+        "return_pct": -4.24,
+        "max_gain_pct": 1.12,
+        "max_loss_pct": -4.71
+      },
+      {
+        "code": "214430",
+        "name": "아이쓰리시스템",
+        "open": 50800.0,
+        "close": 52000.0,
+        "high": 53900.0,
+        "low": 49650.0,
+        "return_pct": 2.36,
+        "max_gain_pct": 6.1,
+        "max_loss_pct": -2.26
+      },
+      {
+        "code": "175330",
+        "name": "JB금융지주",
+        "open": 23850.0,
+        "close": 23500.0,
+        "high": 24500.0,
+        "low": 23300.0,
+        "return_pct": -1.47,
+        "max_gain_pct": 2.73,
+        "max_loss_pct": -2.31
+      },
+      {
+        "code": "006120",
+        "name": "SK디스커버리",
+        "open": 58400.0,
+        "close": 58200.0,
+        "high": 59000.0,
+        "low": 57100.0,
+        "return_pct": -0.34,
+        "max_gain_pct": 1.03,
+        "max_loss_pct": -2.23
+      },
+      {
+        "code": "214450",
+        "name": "파마리서치",
+        "open": 250000.0,
+        "close": 239000.0,
+        "high": 250000.0,
+        "low": 238000.0,
+        "return_pct": -4.4,
+        "max_gain_pct": 0.0,
+        "max_loss_pct": -4.8
+      },
+      {
+        "code": "031210",
+        "name": "서울보증보험",
+        "open": 38200.0,
+        "close": 37200.0,
+        "high": 38350.0,
+        "low": 36800.0,
+        "return_pct": -2.62,
+        "max_gain_pct": 0.39,
+        "max_loss_pct": -3.66
+      },
+      {
+        "code": "039200",
+        "name": "오스코텍",
+        "open": 30050.0,
+        "close": 29650.0,
+        "high": 31300.0,
+        "low": 29400.0,
+        "return_pct": -1.33,
+        "max_gain_pct": 4.16,
+        "max_loss_pct": -2.16
+      },
+      {
+        "code": "357780",
+        "name": "솔브레인",
+        "open": 241000.0,
+        "close": 228000.0,
+        "high": 241000.0,
+        "low": 225500.0,
+        "return_pct": -5.39,
+        "max_gain_pct": 0.0,
+        "max_loss_pct": -6.43
+      }
+    ],
+    "avg_return_pct": -2.1,
+    "excess_pct": -0.63,
+    "win_count": 2,
+    "total_count": 10,
+    "best": {
+      "code": "214430",
+      "name": "아이쓰리시스템",
+      "open": 50800.0,
+      "close": 52000.0,
+      "high": 53900.0,
+      "low": 49650.0,
+      "return_pct": 2.36,
+      "max_gain_pct": 6.1,
+      "max_loss_pct": -2.26
+    },
+    "worst": {
+      "code": "357780",
+      "name": "솔브레인",
+      "open": 241000.0,
+      "close": 228000.0,
+      "high": 241000.0,
+      "low": 225500.0,
+      "return_pct": -5.39,
+      "max_gain_pct": 0.0,
+      "max_loss_pct": -6.43
+    },
+    "variants": {
+      "reversal": {
+        "label": "역추세 (대조군)",
+        "traded": true,
+        "avg_return_pct": -2.81,
+        "excess_pct": -1.34,
+        "win_count": 1,
+        "total_count": 10
+      },
+      "momentum": {
+        "label": "추세추종 (대조군)",
+        "traded": true,
+        "avg_return_pct": 2.61,
+        "excess_pct": 4.08,
+        "win_count": 6,
+        "total_count": 9
+      },
+      "oversold": {
+        "label": "과매도 단일팩터 (대조군)",
+        "traded": true,
+        "avg_return_pct": -1.96,
+        "excess_pct": -0.49,
+        "win_count": 2,
+        "total_count": 10
+      },
+      "quality_oversold": {
+        "label": "우량 과매도 (2단계, 발행본)",
+        "traded": true,
+        "avg_return_pct": -2.1,
+        "excess_pct": -0.63,
+        "win_count": 2,
+        "total_count": 10
+      },
+      "reversal_timed": {
+        "label": "역추세 + 시장 타이밍",
+        "traded": true,
+        "avg_return_pct": -2.81,
+        "excess_pct": -1.34,
+        "win_count": 1,
+        "total_count": 10
+      }
+    },
+    "stale_open_dropped": 0
   }
 }
