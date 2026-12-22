@@ -156,7 +156,18 @@
         "[참고] 컨센서스 목표주가 대비 +53%",
         "[참고] ROE 11.1%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "033780",
+        "name": "KT&G",
+        "open": 162500.0,
+        "close": 160200.0,
+        "high": 162500.0,
+        "low": 159200.0,
+        "return_pct": -1.42,
+        "max_gain_pct": 0.0,
+        "max_loss_pct": -2.03
+      }
     },
     {
       "rank": 2,
@@ -230,7 +241,18 @@
         "[참고] 컨센서스 목표주가 대비 +61%",
         "[참고] ROE 5.8%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "004370",
+        "name": "농심",
+        "open": 338500.0,
+        "close": 337500.0,
+        "high": 338500.0,
+        "low": 334500.0,
+        "return_pct": -0.3,
+        "max_gain_pct": 0.0,
+        "max_loss_pct": -1.18
+      }
     },
     {
       "rank": 3,
@@ -304,7 +326,18 @@
         "[참고] 컨센서스 목표주가 대비 +91%",
         "[참고] ROE 5.9%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "035420",
+        "name": "NAVER",
+        "open": 152300.0,
+        "close": 157300.0,
+        "high": 158500.0,
+        "low": 152300.0,
+        "return_pct": 3.28,
+        "max_gain_pct": 4.07,
+        "max_loss_pct": 0.0
+      }
     },
     {
       "rank": 4,
@@ -378,7 +411,18 @@
         "[참고] 컨센서스 목표주가 대비 +62%",
         "[참고] ROE 29.8%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "003230",
+        "name": "삼양식품",
+        "open": 1140000.0,
+        "close": 1124000.0,
+        "high": 1140000.0,
+        "low": 1109000.0,
+        "return_pct": -1.4,
+        "max_gain_pct": 0.0,
+        "max_loss_pct": -2.72
+      }
     },
     {
       "rank": 5,
@@ -452,7 +496,18 @@
         "[참고] 컨센서스 목표주가 대비 +82%",
         "[참고] ROE 21.4%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "214450",
+        "name": "파마리서치",
+        "open": 231500.0,
+        "close": 232500.0,
+        "high": 235500.0,
+        "low": 228500.0,
+        "return_pct": 0.43,
+        "max_gain_pct": 1.73,
+        "max_loss_pct": -1.3
+      }
     },
     {
       "rank": 6,
@@ -526,7 +581,18 @@
         "[참고] 컨센서스 목표주가 대비 +59%",
         "[참고] ROE 9.9%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "105560",
+        "name": "KB금융",
+        "open": 141000.0,
+        "close": 139800.0,
+        "high": 141000.0,
+        "low": 138600.0,
+        "return_pct": -0.85,
+        "max_gain_pct": 0.0,
+        "max_loss_pct": -1.7
+      }
     },
     {
       "rank": 7,
@@ -600,7 +666,18 @@
         "[참고] 컨센서스 목표주가 대비 +65%",
         "[참고] ROE 4.9%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "069960",
+        "name": "현대백화점",
+        "open": 77200.0,
+        "close": 77700.0,
+        "high": 78000.0,
+        "low": 76100.0,
+        "return_pct": 0.65,
+        "max_gain_pct": 1.04,
+        "max_loss_pct": -1.42
+      }
     },
     {
       "rank": 8,
@@ -674,7 +751,18 @@
         "[참고] 컨센서스 목표주가 대비 +88%",
         "[참고] ROE 13.1%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "012450",
+        "name": "한화에어로스페이스",
+        "open": 633000.0,
+        "close": 700000.0,
+        "high": 703000.0,
+        "low": 626000.0,
+        "return_pct": 10.58,
+        "max_gain_pct": 11.06,
+        "max_loss_pct": -1.11
+      }
     },
     {
       "rank": 9,
@@ -748,7 +836,18 @@
         "[참고] 컨센서스 목표주가 대비 +50%",
         "[참고] ROE 7.1%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "024110",
+        "name": "기업은행",
+        "open": 17910.0,
+        "close": 18130.0,
+        "high": 18150.0,
+        "low": 17780.0,
+        "return_pct": 1.23,
+        "max_gain_pct": 1.34,
+        "max_loss_pct": -0.73
+      }
     },
     {
       "rank": 10,
@@ -822,7 +921,18 @@
         "[참고] 컨센서스 목표주가 대비 +84%",
         "[참고] ROE 5.1%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "001120",
+        "name": "LX인터내셔널",
+        "open": 32700.0,
+        "close": 33350.0,
+        "high": 33350.0,
+        "low": 32450.0,
+        "return_pct": 1.99,
+        "max_gain_pct": 1.99,
+        "max_loss_pct": -0.76
+      }
     }
   ],
   "previous_result": {
@@ -1449,5 +1559,191 @@
       "min_oc_after_down_samples": 10
     },
     "max_per_sector": 3
+  },
+  "realized": {
+    "date": "2026-12-21",
+    "trade_date": "2026-12-21",
+    "benchmark_pct": 1.48,
+    "results": [
+      {
+        "code": "033780",
+        "name": "KT&G",
+        "open": 162500.0,
+        "close": 160200.0,
+        "high": 162500.0,
+        "low": 159200.0,
+        "return_pct": -1.42,
+        "max_gain_pct": 0.0,
+        "max_loss_pct": -2.03
+      },
+      {
+        "code": "004370",
+        "name": "농심",
+        "open": 338500.0,
+        "close": 337500.0,
+        "high": 338500.0,
+        "low": 334500.0,
+        "return_pct": -0.3,
+        "max_gain_pct": 0.0,
+        "max_loss_pct": -1.18
+      },
+      {
+        "code": "035420",
+        "name": "NAVER",
+        "open": 152300.0,
+        "close": 157300.0,
+        "high": 158500.0,
+        "low": 152300.0,
+        "return_pct": 3.28,
+        "max_gain_pct": 4.07,
+        "max_loss_pct": 0.0
+      },
+      {
+        "code": "003230",
+        "name": "삼양식품",
+        "open": 1140000.0,
+        "close": 1124000.0,
+        "high": 1140000.0,
+        "low": 1109000.0,
+        "return_pct": -1.4,
+        "max_gain_pct": 0.0,
+        "max_loss_pct": -2.72
+      },
+      {
+        "code": "214450",
+        "name": "파마리서치",
+        "open": 231500.0,
+        "close": 232500.0,
+        "high": 235500.0,
+        "low": 228500.0,
+        "return_pct": 0.43,
+        "max_gain_pct": 1.73,
+        "max_loss_pct": -1.3
+      },
+      {
+        "code": "105560",
+        "name": "KB금융",
+        "open": 141000.0,
+        "close": 139800.0,
+        "high": 141000.0,
+        "low": 138600.0,
+        "return_pct": -0.85,
+        "max_gain_pct": 0.0,
+        "max_loss_pct": -1.7
+      },
+      {
+        "code": "069960",
+        "name": "현대백화점",
+        "open": 77200.0,
+        "close": 77700.0,
+        "high": 78000.0,
+        "low": 76100.0,
+        "return_pct": 0.65,
+        "max_gain_pct": 1.04,
+        "max_loss_pct": -1.42
+      },
+      {
+        "code": "012450",
+        "name": "한화에어로스페이스",
+        "open": 633000.0,
+        "close": 700000.0,
+        "high": 703000.0,
+        "low": 626000.0,
+        "return_pct": 10.58,
+        "max_gain_pct": 11.06,
+        "max_loss_pct": -1.11
+      },
+      {
+        "code": "024110",
+        "name": "기업은행",
+        "open": 17910.0,
+        "close": 18130.0,
+        "high": 18150.0,
+        "low": 17780.0,
+        "return_pct": 1.23,
+        "max_gain_pct": 1.34,
+        "max_loss_pct": -0.73
+      },
+      {
+        "code": "001120",
+        "name": "LX인터내셔널",
+        "open": 32700.0,
+        "close": 33350.0,
+        "high": 33350.0,
+        "low": 32450.0,
+        "return_pct": 1.99,
+        "max_gain_pct": 1.99,
+        "max_loss_pct": -0.76
+      }
+    ],
+    "avg_return_pct": 1.42,
+    "excess_pct": -0.06,
+    "win_count": 6,
+    "total_count": 10,
+    "best": {
+      "code": "012450",
+      "name": "한화에어로스페이스",
+      "open": 633000.0,
+      "close": 700000.0,
+      "high": 703000.0,
+      "low": 626000.0,
+      "return_pct": 10.58,
+      "max_gain_pct": 11.06,
+      "max_loss_pct": -1.11
+    },
+    "worst": {
+      "code": "033780",
+      "name": "KT&G",
+      "open": 162500.0,
+      "close": 160200.0,
+      "high": 162500.0,
+      "low": 159200.0,
+      "return_pct": -1.42,
+      "max_gain_pct": 0.0,
+      "max_loss_pct": -2.03
+    },
+    "variants": {
+      "reversal": {
+        "label": "역추세 (대조군)",
+        "traded": true,
+        "avg_return_pct": 1.61,
+        "excess_pct": 0.13,
+        "win_count": 8,
+        "total_count": 10
+      },
+      "momentum": {
+        "label": "추세추종 (대조군)",
+        "traded": true,
+        "avg_return_pct": -0.55,
+        "excess_pct": -2.03,
+        "win_count": 4,
+        "total_count": 9
+      },
+      "oversold": {
+        "label": "과매도 단일팩터 (대조군)",
+        "traded": true,
+        "avg_return_pct": 0.23,
+        "excess_pct": -1.25,
+        "win_count": 5,
+        "total_count": 10
+      },
+      "quality_oversold": {
+        "label": "우량 과매도 (2단계, 발행본)",
+        "traded": true,
+        "avg_return_pct": 1.42,
+        "excess_pct": -0.06,
+        "win_count": 6,
+        "total_count": 10
+      },
+      "reversal_timed": {
+        "label": "역추세 + 시장 타이밍",
+        "traded": false,
+        "avg_return_pct": 0.0,
+        "excess_pct": 0.0,
+        "win_count": 0,
+        "total_count": 0
+      }
+    },
+    "stale_open_dropped": 1
   }
 }
