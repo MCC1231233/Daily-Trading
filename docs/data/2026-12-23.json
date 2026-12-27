@@ -156,7 +156,18 @@
         "[참고] 컨센서스 목표주가 대비 +56%",
         "[참고] ROE 11.1%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "033780",
+        "name": "KT&G",
+        "open": 159700.0,
+        "close": 161800.0,
+        "high": 162600.0,
+        "low": 158700.0,
+        "return_pct": 1.31,
+        "max_gain_pct": 1.82,
+        "max_loss_pct": -0.63
+      }
     },
     {
       "rank": 2,
@@ -230,7 +241,18 @@
         "[참고] 컨센서스 목표주가 대비 +67%",
         "[참고] ROE 29.8%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "003230",
+        "name": "삼양식품",
+        "open": 1115000.0,
+        "close": 1141000.0,
+        "high": 1153500.0,
+        "low": 1108000.0,
+        "return_pct": 2.33,
+        "max_gain_pct": 3.45,
+        "max_loss_pct": -0.63
+      }
     },
     {
       "rank": 3,
@@ -304,7 +326,18 @@
         "[참고] 컨센서스 목표주가 대비 +114%",
         "[참고] ROE 6.0%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "096770",
+        "name": "SK이노베이션",
+        "open": 93500.0,
+        "close": 93700.0,
+        "high": 95300.0,
+        "low": 92200.0,
+        "return_pct": 0.21,
+        "max_gain_pct": 1.93,
+        "max_loss_pct": -1.39
+      }
     },
     {
       "rank": 4,
@@ -378,7 +411,18 @@
         "[참고] 컨센서스 목표주가 대비 +83%",
         "[참고] ROE 21.4%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "214450",
+        "name": "파마리서치",
+        "open": 230000.0,
+        "close": 229500.0,
+        "high": 235000.0,
+        "low": 228000.0,
+        "return_pct": -0.22,
+        "max_gain_pct": 2.17,
+        "max_loss_pct": -0.87
+      }
     },
     {
       "rank": 5,
@@ -451,7 +495,18 @@
         "[참고] 52주 고점 대비 -18.0%",
         "[참고] ROE 7.8%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "026960",
+        "name": "동서",
+        "open": 25000.0,
+        "close": 25100.0,
+        "high": 25400.0,
+        "low": 24900.0,
+        "return_pct": 0.4,
+        "max_gain_pct": 1.6,
+        "max_loss_pct": -0.4
+      }
     },
     {
       "rank": 6,
@@ -525,7 +580,18 @@
         "[참고] 컨센서스 목표주가 대비 +86%",
         "[참고] ROE 5.1%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "001120",
+        "name": "LX인터내셔널",
+        "open": 32600.0,
+        "close": 34000.0,
+        "high": 34100.0,
+        "low": 32450.0,
+        "return_pct": 4.29,
+        "max_gain_pct": 4.6,
+        "max_loss_pct": -0.46
+      }
     },
     {
       "rank": 7,
@@ -599,7 +665,18 @@
         "[참고] 컨센서스 목표주가 대비 +47%",
         "[참고] ROE 16.5%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "021240",
+        "name": "코웨이",
+        "open": 95300.0,
+        "close": 96600.0,
+        "high": 97300.0,
+        "low": 94300.0,
+        "return_pct": 1.36,
+        "max_gain_pct": 2.1,
+        "max_loss_pct": -1.05
+      }
     },
     {
       "rank": 8,
@@ -673,7 +750,18 @@
         "[참고] 컨센서스 목표주가 대비 +56%",
         "[참고] ROE 9.9%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "105560",
+        "name": "KB금융",
+        "open": 141500.0,
+        "close": 142900.0,
+        "high": 144400.0,
+        "low": 140400.0,
+        "return_pct": 0.99,
+        "max_gain_pct": 2.05,
+        "max_loss_pct": -0.78
+      }
     },
     {
       "rank": 9,
@@ -746,7 +834,18 @@
         "[참고] 52주 고점 대비 -73.8%",
         "[참고] ROE -15.1%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "032820",
+        "name": "우리기술",
+        "open": 7920.0,
+        "close": 8270.0,
+        "high": 8680.0,
+        "low": 7920.0,
+        "return_pct": 4.42,
+        "max_gain_pct": 9.6,
+        "max_loss_pct": 0.0
+      }
     },
     {
       "rank": 10,
@@ -820,7 +919,18 @@
         "[참고] 컨센서스 목표주가 대비 +89%",
         "[참고] ROE 67.9%",
         "참고 지표는 선정에 사용되지 않았습니다 — 점수는 RSI 하나로만 계산됩니다."
-      ]
+      ],
+      "realized": {
+        "code": "043260",
+        "name": "성호전자",
+        "open": 18600.0,
+        "close": 18280.0,
+        "high": 18810.0,
+        "low": 18040.0,
+        "return_pct": -1.72,
+        "max_gain_pct": 1.13,
+        "max_loss_pct": -3.01
+      }
     }
   ],
   "previous_result": {
@@ -1447,5 +1557,191 @@
       "min_oc_after_down_samples": 10
     },
     "max_per_sector": 3
+  },
+  "realized": {
+    "date": "2026-12-23",
+    "trade_date": "2026-12-23",
+    "benchmark_pct": 0.44,
+    "results": [
+      {
+        "code": "033780",
+        "name": "KT&G",
+        "open": 159700.0,
+        "close": 161800.0,
+        "high": 162600.0,
+        "low": 158700.0,
+        "return_pct": 1.31,
+        "max_gain_pct": 1.82,
+        "max_loss_pct": -0.63
+      },
+      {
+        "code": "003230",
+        "name": "삼양식품",
+        "open": 1115000.0,
+        "close": 1141000.0,
+        "high": 1153500.0,
+        "low": 1108000.0,
+        "return_pct": 2.33,
+        "max_gain_pct": 3.45,
+        "max_loss_pct": -0.63
+      },
+      {
+        "code": "096770",
+        "name": "SK이노베이션",
+        "open": 93500.0,
+        "close": 93700.0,
+        "high": 95300.0,
+        "low": 92200.0,
+        "return_pct": 0.21,
+        "max_gain_pct": 1.93,
+        "max_loss_pct": -1.39
+      },
+      {
+        "code": "214450",
+        "name": "파마리서치",
+        "open": 230000.0,
+        "close": 229500.0,
+        "high": 235000.0,
+        "low": 228000.0,
+        "return_pct": -0.22,
+        "max_gain_pct": 2.17,
+        "max_loss_pct": -0.87
+      },
+      {
+        "code": "026960",
+        "name": "동서",
+        "open": 25000.0,
+        "close": 25100.0,
+        "high": 25400.0,
+        "low": 24900.0,
+        "return_pct": 0.4,
+        "max_gain_pct": 1.6,
+        "max_loss_pct": -0.4
+      },
+      {
+        "code": "001120",
+        "name": "LX인터내셔널",
+        "open": 32600.0,
+        "close": 34000.0,
+        "high": 34100.0,
+        "low": 32450.0,
+        "return_pct": 4.29,
+        "max_gain_pct": 4.6,
+        "max_loss_pct": -0.46
+      },
+      {
+        "code": "021240",
+        "name": "코웨이",
+        "open": 95300.0,
+        "close": 96600.0,
+        "high": 97300.0,
+        "low": 94300.0,
+        "return_pct": 1.36,
+        "max_gain_pct": 2.1,
+        "max_loss_pct": -1.05
+      },
+      {
+        "code": "105560",
+        "name": "KB금융",
+        "open": 141500.0,
+        "close": 142900.0,
+        "high": 144400.0,
+        "low": 140400.0,
+        "return_pct": 0.99,
+        "max_gain_pct": 2.05,
+        "max_loss_pct": -0.78
+      },
+      {
+        "code": "032820",
+        "name": "우리기술",
+        "open": 7920.0,
+        "close": 8270.0,
+        "high": 8680.0,
+        "low": 7920.0,
+        "return_pct": 4.42,
+        "max_gain_pct": 9.6,
+        "max_loss_pct": 0.0
+      },
+      {
+        "code": "043260",
+        "name": "성호전자",
+        "open": 18600.0,
+        "close": 18280.0,
+        "high": 18810.0,
+        "low": 18040.0,
+        "return_pct": -1.72,
+        "max_gain_pct": 1.13,
+        "max_loss_pct": -3.01
+      }
+    ],
+    "avg_return_pct": 1.34,
+    "excess_pct": 0.9,
+    "win_count": 8,
+    "total_count": 10,
+    "best": {
+      "code": "032820",
+      "name": "우리기술",
+      "open": 7920.0,
+      "close": 8270.0,
+      "high": 8680.0,
+      "low": 7920.0,
+      "return_pct": 4.42,
+      "max_gain_pct": 9.6,
+      "max_loss_pct": 0.0
+    },
+    "worst": {
+      "code": "043260",
+      "name": "성호전자",
+      "open": 18600.0,
+      "close": 18280.0,
+      "high": 18810.0,
+      "low": 18040.0,
+      "return_pct": -1.72,
+      "max_gain_pct": 1.13,
+      "max_loss_pct": -3.01
+    },
+    "variants": {
+      "reversal": {
+        "label": "역추세 (대조군)",
+        "traded": true,
+        "avg_return_pct": 2.53,
+        "excess_pct": 2.09,
+        "win_count": 8,
+        "total_count": 10
+      },
+      "momentum": {
+        "label": "추세추종 (대조군)",
+        "traded": true,
+        "avg_return_pct": 0.82,
+        "excess_pct": 0.38,
+        "win_count": 5,
+        "total_count": 10
+      },
+      "oversold": {
+        "label": "과매도 단일팩터 (대조군)",
+        "traded": true,
+        "avg_return_pct": 1.65,
+        "excess_pct": 1.21,
+        "win_count": 8,
+        "total_count": 10
+      },
+      "quality_oversold": {
+        "label": "우량 과매도 (2단계, 발행본)",
+        "traded": true,
+        "avg_return_pct": 1.34,
+        "excess_pct": 0.9,
+        "win_count": 8,
+        "total_count": 10
+      },
+      "reversal_timed": {
+        "label": "역추세 + 시장 타이밍",
+        "traded": true,
+        "avg_return_pct": 2.53,
+        "excess_pct": 2.09,
+        "win_count": 8,
+        "total_count": 10
+      }
+    },
+    "stale_open_dropped": 0
   }
 }
